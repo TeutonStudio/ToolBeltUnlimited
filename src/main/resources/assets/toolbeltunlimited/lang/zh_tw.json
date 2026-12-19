@@ -1,0 +1,14 @@
+{
+  "text.toolbeltunlimited.row_ring": "第 %s 列 = 圓環 %s",
+  "text.toolbeltunlimited.rings": "圓環 %s–%s / %s",
+  "text.toolbeltunlimited.scroll": "滾動：更多列／圓環",
+  "text.toolbeltunlimited.hide_row": "從圓環選取中隱藏第 %s 列",
+  "text.toolbeltunlimited.show_row": "於圓環選取中顯示第 %s 列",
+  "text.toolbeltunlimited.rings_visible": "圓環：%s",
+  "text.toolbeltunlimited.no_rings": "無可見圓環",
+  "text.toolbeltunlimited.all_hidden": "隱藏",
+  "text.toolbeltunlimited.scroll_columns": "滾動：切換列 · Shift+滾動：切換欄",
+  "toolbeltunlimited.configuration.itemsPerRing": "每個圓環／物品欄位的格數",
+  "toolbeltunlimited.configuration.useRings": "使用圓環選單",
+  "toolbeltunlimited.configuration.maxVisibleRings": "最大可見圓環數"
+}
